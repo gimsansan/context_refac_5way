@@ -1,0 +1,14 @@
+{
+  "folders": [
+    { "name": "01 — useMemo", "path": "01-usememo" },
+    { "name": "02 — React.memo", "path": "02-react-memo" },
+    { "name": "03 — Provider 분리", "path": "03-provider-split" },
+    { "name": "04 — Context 도메인 분리", "path": "04-context-domain-split" },
+    { "name": "05 — Context 읽기/변경 분리", "path": "05-context-read-write-split" }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true
+    }
+  }
+}
